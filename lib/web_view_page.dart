@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter/webview_flutter.dart';
@@ -22,6 +23,14 @@ class _WebViewPageState extends State<WebViewPage> {
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setNavigationDelegate(
         NavigationDelegate(
+          onSslAuthError: (SslAuthError error) {
+            // Debug + Charles 等抓包：信任自签证书，便于本地调试（勿用于 Release）
+            if (kDebugMode) {
+              error.proceed();
+            } else {
+              error.cancel();
+            }
+          },
           onWebResourceError: (WebResourceError error) {
             if (!mounted) return;
             ScaffoldMessenger.of(context).showSnackBar(
