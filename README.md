@@ -8,6 +8,20 @@ Flutter 示例应用：内嵌 WebView 打开 [百度](https://www.baidu.com)，�
 - Android SDK（`flutter doctor` 中 Android toolchain 无报错）
 - 真机 USB 调试已开启，或 Android 模拟器已运行
 
+### 国内网络加速（可选）
+
+**Maven / Gradle（已写入 `android/settings.gradle.kts` + `build.gradle.kts`）**  
+拉取 Android 依赖、Gradle 插件走阿里云；Gradle 本体走腾讯云（`gradle-wrapper.properties`）。
+
+**Flutter / Dart（终端里 export，或写入 `~/.zshrc`）**
+
+```bash
+export PUB_HOSTED_URL=https://pub.flutter-io.cn
+export FLUTTER_STORAGE_BASE_URL=https://storage.flutter-io.cn
+```
+
+**Android SDK / NDK（`sdkmanager` 下载慢时）** 需单独用镜像或代理，不能只靠 `settings.gradle.kts`。
+
 检查环境：
 
 ```bash
