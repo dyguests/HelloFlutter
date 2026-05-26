@@ -1,0 +1,28 @@
+android/gradle/wrapper/gradle-wrapper.properties
+  s_c901c603e574d5::t_fd8163d8b0181c 5
+android/build.gradle.kts
+  s_c901c603e574d5::t_fc52ef34976eca 3-4
+android/settings.gradle.kts
+  s_c901c603e574d5::t_d0732616cfa358 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "e4b1185befac0f8567a1ac0f02b8938c8c2ab3bc",
+  "prompts": {},
+  "humans": {
+    "h_7cb8b90b5367bd": {
+      "author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  },
+  "sessions": {
+    "s_c901c603e574d5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e1f98db3-105c-461f-98f4-7c8cecdc1b62",
+        "model": "default"
+      },
+      "human_author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  }
+}
