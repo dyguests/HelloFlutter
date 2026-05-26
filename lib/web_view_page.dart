@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -24,11 +26,11 @@ class _WebViewPageState extends State<WebViewPage> {
       ..setNavigationDelegate(
         NavigationDelegate(
           onSslAuthError: (SslAuthError error) {
-            // Debug + Charles 等抓包：信任自签证书，便于本地调试（勿用于 Release）
+            // Debug + Charles：子域(t10.baidu.com 等)也会走 SSL 错误，必须 await proceed
             if (kDebugMode) {
-              error.proceed();
+              unawaited(_trustSslErrorForDebug(error));
             } else {
-              error.cancel();
+              unawaited(error.cancel());
             }
           },
           onWebResourceError: (WebResourceError error) {
@@ -40,6 +42,11 @@ class _WebViewPageState extends State<WebViewPage> {
         ),
       )
       ..loadRequest(Uri.parse(WebViewPage.initialUrl));
+  }
+
+  /// Charles 抓包时忽略证书错误（仅 Debug；Release 走 cancel）
+  static Future<void> _trustSslErrorForDebug(SslAuthError error) async {
+    await error.proceed();
   }
 
   Future<void> _handleBack() async {

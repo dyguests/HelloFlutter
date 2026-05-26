@@ -65,3 +65,4 @@ flutter test
 - 设备未列出：检查 USB 调试、数据线、运行 `adb devices`
 - 依赖失败：确认网络后重试 `flutter pub get`
 - WebView 空白：确认手机可访问外网，且已声明 `INTERNET` 权限（已配置）
+- Charles 部分子域仍 SSL 失败：Charles → SSL Proxying 添加 `*.baidu.com:443`；手机安装并信任 Charles 证书；Debug 包已配置 `network_security_config` 信任用户证书，改完后需 **重新安装 Debug 包**（`flutter run`），不能只热重载
