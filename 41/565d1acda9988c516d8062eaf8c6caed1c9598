@@ -1,0 +1,32 @@
+README.md
+  s_c901c603e574d5::t_5bf55fd5b36a5c 68
+android/app/src/debug/AndroidManifest.xml
+  s_c901c603e574d5::t_213187b310f35a 2-3
+lib/web_view_page.dart
+  s_c901c603e574d5::t_2ebae2a31a4605 29,31,33
+  s_c901c603e574d5::t_6d9df387a3bf2b 47-51
+  s_c901c603e574d5::t_62aa7429e73cdd 1-2
+android/app/src/debug/res/xml/network_security_config.xml
+  s_c901c603e574d5::t_adca9354f5f33b 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "41565d1acda9988c516d8062eaf8c6caed1c9598",
+  "prompts": {},
+  "humans": {
+    "h_7cb8b90b5367bd": {
+      "author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  },
+  "sessions": {
+    "s_c901c603e574d5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e1f98db3-105c-461f-98f4-7c8cecdc1b62",
+        "model": "default"
+      },
+      "human_author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  }
+}
