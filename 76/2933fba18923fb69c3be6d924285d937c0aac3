@@ -1,0 +1,24 @@
+android/.gitignore
+  s_c901c603e574d5::t_889a66c72ebafe 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "762933fba18923fb69c3be6d924285d937c0aac3",
+  "prompts": {},
+  "humans": {
+    "h_7cb8b90b5367bd": {
+      "author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  },
+  "sessions": {
+    "s_c901c603e574d5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e1f98db3-105c-461f-98f4-7c8cecdc1b62",
+        "model": "default"
+      },
+      "human_author": "honglin.fan <honglin.fan@ly.com>"
+    }
+  }
+}
